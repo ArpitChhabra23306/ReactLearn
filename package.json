@@ -4,7 +4,9 @@
     "postcss": "^8.5.3"
   },
   "dependencies": {
+    "@reduxjs/toolkit": "^2.8.2",
     "@tailwindcss/vite": "^4.1.8",
+    "react-redux": "^9.2.0",
     "react-router-dom": "^7.6.0",
     "tailwindcss": "^4.1.8"
   }
